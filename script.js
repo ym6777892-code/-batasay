@@ -38,10 +38,10 @@ const MENU = [
     { ar: "تركي", en: "Turkey", price: 60 }
   ]},
   { id: "crepes", ar: "كريبات", en: "Crepes", items: [
-    { ar: "كريب بطاطس", en: "Potato Crepe", price: 110 },
-    { ar: "كريب زنجر", en: "Zinger Crepe", price: 140 },
-    { ar: "كريب سجق", en: "Sausage Crepe", price: 145 },
-    { ar: "كريب ميكس", en: "Mix Crepe", price: 155 }
+    { ar: "كريب بطاطس", en: "Potato Crepe", price: 120 },
+    { ar: "كريب زنجر", en: "Zinger Crepe", price: 175 },
+    { ar: "كريب سجق", en: "Sausage Crepe", price: 155 },
+    { ar: "كريب ميكس", en: "Mix Crepe", price: 215 }
   ]},
   { id: "drinks", ar: "مشروبات", en: "Drinks", items: [
     { ar: "كولا", en: "Cola", price: 30 },
