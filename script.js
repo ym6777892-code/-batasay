@@ -1,25 +1,25 @@
 /* ===== بيانات المنيو: عدّل الأسعار والأوصاف والأصناف من هنا فقط ===== */
 const MENU = [
   { id: "classic", ar: "بطاطس كلاسيك", en: "Classic Potato", items: [
-    { ar: "بطاطساية كلاسيك - عادي", en: "Batatisaya Classic - Regular", price: 95,
+    { ar: "بطاطساية كلاسيك - عادي", en: "Batatisaya Classic - Regular", price: 110,
       desc: { ar: "200 جم من البطاطس.", en: "200 g of potatoes." } },
-    { ar: "بطاطساية كلاسيك - كبير", en: "Batatisaya Classic - Large", price: 140,
+    { ar: "بطاطساية كلاسيك - كبير", en: "Batatisaya Classic - Large", price: 160,
       desc: { ar: "300 جم من البطاطس.", en: "300 g of potatoes." } }
   ]},
   { id: "mix", ar: "ميكس بطاطساية", en: "Mix Batatisaya", items: [
-    { ar: "ميكس بطاطساية - عادي", en: "Mix Batatisaya - Regular", price: 140,
+    { ar: "ميكس بطاطساية - عادي", en: "Mix Batatisaya - Regular", price: 160,
       desc: { ar: "200 جم بطاطس مع صوصين من اختيارك.", en: "200 g of potatoes with two sauces of your choice." } },
-    { ar: "ميكس بطاطساية - كبير", en: "Mix Batatisaya - Large", price: 160,
+    { ar: "ميكس بطاطساية - كبير", en: "Mix Batatisaya - Large", price: 185,
       desc: { ar: "300 جم بطاطس مع صوصين من اختيارك.", en: "300 g of potatoes with two sauces of your choice." } }
   ]},
   { id: "signature", ar: "بطاطساية سيجنتشر", en: "Batatisaya Signature", items: [
-    { ar: "بطاطساية الأصلية", en: "The Original Batatisaya Fries", price: 180,
+    { ar: "بطاطساية الأصلية", en: "The Original Batatisaya Fries", price: 210,
       desc: { ar: "صوص جبنة شيدر، صوص بطاطساية، بصل مقرمش، ومخلل.", en: "Cheddar cheese sauce, Batatisaya sauce, crispy onions, and pickles." } },
-    { ar: "بطاطساية فاير", en: "Batatisaya Fire Fries", price: 180,
+    { ar: "بطاطساية فاير", en: "Batatisaya Fire Fries", price: 210,
       desc: { ar: "صوص جبنة شيدر، سبايسي مايونيز، هالبينو، وبصل مقرمش.", en: "Cheddar cheese sauce, spicy mayonnaise, jalapeños, and crispy onions." } },
-    { ar: "بطاطساية سموكي", en: "Batatisaya Smoky Fries", price: 190,
+    { ar: "بطاطساية سموكي", en: "Batatisaya Smoky Fries", price: 220,
       desc: { ar: "صوص جبنة شيدر، صوص باربيكيو، بيف بيكون، وبصل مقرمش.", en: "Cheddar cheese sauce, barbecue sauce, beef bacon, and crispy onions." } },
-    { ar: "بطاطساية كريسبي", en: "Batatisaya Crispy Fries", price: 195,
+    { ar: "بطاطساية كريسبي", en: "Batatisaya Crispy Fries", price: 225,
       desc: { ar: "كريسبي تشيكن، صوص بافلو، صوص رانش، جبنة شيدر، وهالبينو.", en: "Crispy chicken, Buffalo sauce, ranch sauce, cheddar cheese, and jalapeños." } }
   ]},
   { id: "snacks", ar: "سناكس", en: "Snacks", items: [
@@ -27,25 +27,25 @@ const MENU = [
       desc: { ar: "كرات بطاطس محشوة بالجبنة، مقرمشة من الخارج.", en: "Cheese-stuffed potato balls, crispy on the outside." } }
   ]},
   { id: "sides", ar: "الأصناف الجانبية والصوصات", en: "Sides & Sauces", items: [
-    { ar: "صوصات", en: "Sauces", price: 40 },
-    { ar: "هالابينو", en: "Jalapeño", price: 40 },
-    { ar: "خيار مخلل", en: "Pickles", price: 40 },
-    { ar: "هوت دوج", en: "Hot Dog", price: 60 },
-    { ar: "بيف بيكون", en: "Beef Bacon", price: 60 },
-    { ar: "سموك بيف", en: "Smoked Beef", price: 60 },
-    { ar: "بيبروني", en: "Pepperoni", price: 60 },
-    { ar: "سلامي", en: "Salami", price: 60 },
-    { ar: "تركي", en: "Turkey", price: 60 }
+    { ar: "صوصات", en: "Sauces", price: 50 },
+    { ar: "هالابينو", en: "Jalapeño", price: 50 },
+    { ar: "خيار مخلل", en: "Pickles", price: 50 },
+    { ar: "هوت دوج", en: "Hot Dog", price: 70 },
+    { ar: "بيف بيكون", en: "Beef Bacon", price: 70 },
+    { ar: "سموك بيف", en: "Smoked Beef", price: 70 },
+    { ar: "بيبروني", en: "Pepperoni", price: 70 },
+    { ar: "سلامي", en: "Salami", price: 70 },
+    { ar: "تركي", en: "Turkey", price: 70 }
   ]},
   { id: "crepes", ar: "كريبات", en: "Crepes", items: [
-    { ar: "كريب بطاطس", en: "Potato Crepe", price: 120 },
-    { ar: "كريب زنجر", en: "Zinger Crepe", price: 175 },
-    { ar: "كريب سجق", en: "Sausage Crepe", price: 155 },
-    { ar: "كريب ميكس", en: "Mix Crepe", price: 215 }
+    { ar: "كريب بطاطس", en: "Potato Crepe", price: 140 },
+    { ar: "كريب زنجر", en: "Zinger Crepe", price: 200 },
+    { ar: "كريب سجق", en: "Sausage Crepe", price: غير متاح },
+    { ar: "كريب ميكس", en: "Mix Crepe", price: 250 }
   ]},
   { id: "drinks", ar: "مشروبات", en: "Drinks", items: [
-    { ar: "كولا", en: "Cola", price: 30 },
-    { ar: "مياه", en: "Water", price: 20 }
+    { ar: "كولا", en: "Cola", price: 35 },
+    { ar: "مياه", en: "Water", price: 25 }
   ]}
 ];
 
